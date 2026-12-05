@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:33:54Z",
+  "generated_at": "2026-12-05T02:48:40Z",
   "symbols": [
     {
       "symbol": "2330.TW",
@@ -134,7 +134,7 @@
       "sector": "ETF",
       "file": "0050.TW.json",
       "start_date": "2021-12-06",
-      "end_date": "2026-12-04"
+      "end_date": "2026-12-03"
     },
     {
       "symbol": "0056.TW",
@@ -143,7 +143,7 @@
       "sector": "ETF",
       "file": "0056.TW.json",
       "start_date": "2021-12-06",
-      "end_date": "2026-12-04"
+      "end_date": "2026-12-03"
     },
     {
       "symbol": "00878.TW",
@@ -152,7 +152,7 @@
       "sector": "ETF",
       "file": "00878.TW.json",
       "start_date": "2021-12-06",
-      "end_date": "2026-12-04"
+      "end_date": "2026-12-03"
     },
     {
       "symbol": "^TWII",
@@ -170,7 +170,7 @@
       "sector": "美股",
       "file": "^DJI.json",
       "start_date": "2021-12-06",
-      "end_date": "2026-12-03"
+      "end_date": "2026-12-04"
     },
     {
       "symbol": "^GSPC",
@@ -179,7 +179,7 @@
       "sector": "美股",
       "file": "^GSPC.json",
       "start_date": "2021-12-06",
-      "end_date": "2026-12-03"
+      "end_date": "2026-12-04"
     },
     {
       "symbol": "^IXIC",
@@ -188,7 +188,7 @@
       "sector": "美股",
       "file": "^IXIC.json",
       "start_date": "2021-12-06",
-      "end_date": "2026-12-03"
+      "end_date": "2026-12-04"
     },
     {
       "symbol": "^SOX",
@@ -197,7 +197,7 @@
       "sector": "美股",
       "file": "^SOX.json",
       "start_date": "2021-12-06",
-      "end_date": "2026-12-03"
+      "end_date": "2026-12-04"
     },
     {
       "symbol": "^KS11",
@@ -215,7 +215,7 @@
       "sector": "美股ADR",
       "file": "TSM.json",
       "start_date": "2021-12-06",
-      "end_date": "2026-12-03"
+      "end_date": "2026-12-04"
     },
     {
       "symbol": "TWD=X",
