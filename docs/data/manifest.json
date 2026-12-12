@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:48:36Z",
+  "generated_at": "2026-12-12T10:54:22Z",
   "symbols": [
     {
       "symbol": "2330.TW",
@@ -170,7 +170,7 @@
       "sector": "美股",
       "file": "^DJI.json",
       "start_date": "2021-12-13",
-      "end_date": "2026-12-10"
+      "end_date": "2026-12-11"
     },
     {
       "symbol": "^GSPC",
@@ -179,7 +179,7 @@
       "sector": "美股",
       "file": "^GSPC.json",
       "start_date": "2021-12-13",
-      "end_date": "2026-12-10"
+      "end_date": "2026-12-11"
     },
     {
       "symbol": "^IXIC",
@@ -188,7 +188,7 @@
       "sector": "美股",
       "file": "^IXIC.json",
       "start_date": "2021-12-13",
-      "end_date": "2026-12-10"
+      "end_date": "2026-12-11"
     },
     {
       "symbol": "^SOX",
@@ -197,7 +197,7 @@
       "sector": "美股",
       "file": "^SOX.json",
       "start_date": "2021-12-13",
-      "end_date": "2026-12-10"
+      "end_date": "2026-12-11"
     },
     {
       "symbol": "^KS11",
@@ -215,7 +215,7 @@
       "sector": "美股ADR",
       "file": "TSM.json",
       "start_date": "2021-12-13",
-      "end_date": "2026-12-10"
+      "end_date": "2026-12-11"
     },
     {
       "symbol": "TWD=X",
