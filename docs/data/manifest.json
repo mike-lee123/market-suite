@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:46:26Z",
+  "generated_at": "2026-12-21T00:16:35Z",
   "symbols": [
     {
       "symbol": "2330.TW",
@@ -205,7 +205,7 @@
       "category": "macro",
       "sector": "亞股",
       "file": "^KS11.json",
-      "start_date": "2021-12-20",
+      "start_date": "2021-12-21",
       "end_date": "2026-12-18"
     },
     {
@@ -223,8 +223,8 @@
       "category": "macro",
       "sector": "匯率",
       "file": "TWD=X.json",
-      "start_date": "2021-12-20",
-      "end_date": "2026-12-19"
+      "start_date": "2021-12-21",
+      "end_date": "2026-12-21"
     },
     {
       "symbol": "CL=F",
@@ -233,7 +233,7 @@
       "sector": "原物料",
       "file": "CL=F.json",
       "start_date": "2021-12-20",
-      "end_date": "2026-12-18"
+      "end_date": "2026-12-20"
     }
   ]
 }
