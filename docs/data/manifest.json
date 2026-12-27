@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:58:44Z",
+  "generated_at": "2026-12-27T00:26:11Z",
   "symbols": [
     {
       "symbol": "2330.TW",
@@ -224,7 +224,7 @@
       "sector": "匯率",
       "file": "TWD=X.json",
       "start_date": "2021-12-27",
-      "end_date": "2026-12-24"
+      "end_date": "2026-12-26"
     },
     {
       "symbol": "CL=F",
